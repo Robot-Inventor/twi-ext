@@ -1,4 +1,4 @@
-[**twi-ext v1.3.0**](../README.md)
+[**twi-ext v1.3.1**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Class: Tweet
 
-Defined in: [ts/tweet.ts:17](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L17)
+Defined in: [ts/tweet.ts:17](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L17)
 
 Represents a tweet.
 
@@ -16,7 +16,7 @@ Represents a tweet.
 
 > **new Tweet**(`tweet`): `Tweet`
 
-Defined in: [ts/tweet.ts:24](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L24)
+Defined in: [ts/tweet.ts:24](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L24)
 
 Represents a tweet.
 
@@ -40,7 +40,7 @@ The tweet element.
 
 > **get** **data**(): [`TweetData`](../type-aliases/TweetData.md)
 
-Defined in: [ts/tweet.ts:62](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L62)
+Defined in: [ts/tweet.ts:62](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L62)
 
 Read the tweet data using the web client that rendered it.
 
@@ -58,7 +58,7 @@ Tweet data tagged with the web client.
 
 > **get** **element**(): `HTMLElement`
 
-Defined in: [ts/tweet.ts:43](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L43)
+Defined in: [ts/tweet.ts:43](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L43)
 
 Get the tweet element.
 
@@ -76,7 +76,7 @@ The tweet element.
 
 > **get** **metadata**(): [`TweetMetadata`](../interfaces/TweetMetadata.md)
 
-Defined in: [ts/tweet.ts:80](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L80)
+Defined in: [ts/tweet.ts:80](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L80)
 
 Get metadata of the tweet.
 
@@ -94,7 +94,7 @@ Metadata of the tweet.
 
 > **get** **props**(): [`BasicTweetProps`](../interfaces/BasicTweetProps.md)
 
-Defined in: [ts/tweet.ts:51](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L51)
+Defined in: [ts/tweet.ts:51](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L51)
 
 Get the React props of the tweet element.
 
@@ -110,14 +110,13 @@ The React props of the tweet element.
 
 > **quoteTweet**(`text`, `timeoutMs?`, `shouldOpenInNewTab?`): `Promise`\<`void`\>
 
-Defined in: [ts/tweet.ts:155](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/tweet.ts#L155)
+Defined in: [ts/tweet.ts:243](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/tweet.ts#L243)
 
 Quote specified tweet with specified text.
 This function opens the compose screen and inputs text.
 It does not click the submit button.
 
-If the tweet is not retweetable, or failed to open the compose screen,
-it opens new tab with the specified text and the tweet URL.
+If quoting fails, it opens the compose screen in a new tab so the user can finish the quote.
 
 #### Parameters
 
@@ -142,3 +141,5 @@ Whether to open the tweet composer in a new tab immediately.
 #### Returns
 
 `Promise`\<`void`\>
+
+A promise that resolves after preparing the composer or requesting a new tab.
