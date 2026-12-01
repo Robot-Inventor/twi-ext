@@ -1,5 +1,6 @@
+import { asyncQuerySelector, asyncQuerySelectorAll } from "async-query";
 import { TWEETDECK_DOMAINS } from "./constants.js";
-import { asyncQuerySelectorAll } from "async-query";
+import { getWebClient } from "./internal/webClient.js";
 
 type ColorScheme = "light" | "darkblue" | "black" | "unknown";
 
@@ -91,6 +92,24 @@ const enterTweetText = async (text: string, timeoutMs: number): Promise<void> =>
 };
 
 /**
+ * Enter the specified text into an open xweb post composer.
+ * @param text Text to post.
+ * @param timeoutMs Timeout in milliseconds.
+ */
+const enterXwebTweetText = async (text: string, timeoutMs: number): Promise<void> => {
+    const textBox = await asyncQuerySelector<HTMLTextAreaElement>(
+        '[data-slot="xds-modal-body"] textarea',
+        document,
+        timeoutMs
+    );
+
+    if (!textBox) throw new Error("[twi-ext] Failed to get text box of post");
+
+    textBox.value = text;
+    textBox.dispatchEvent(new Event("input", { bubbles: true }));
+};
+
+/**
  * Open the tweet composer in a new tab with the specified text.
  * @param text Text to tweet.
  */
@@ -113,19 +132,28 @@ const composeNewTweet = async (text: string, timeoutMs = 1000, shouldOpenInNewTa
         return;
     }
 
-    const keyboardEvent = new KeyboardEvent("keypress", {
-        bubbles: true,
-        // X/TweetDeck handles this shortcut through the deprecated legacy fields.
-        // oxlint-disable-next-line typescript/no-deprecated
-        keyCode: 78,
-        // oxlint-disable-next-line typescript/no-deprecated
-        which: 78
-    });
+    const isXweb = getWebClient() === "xweb";
+    const keyboardEvent = isXweb
+        ? new KeyboardEvent("keydown", {
+              bubbles: true,
+              cancelable: true,
+              code: "KeyN",
+              key: "n"
+          })
+        : new KeyboardEvent("keypress", {
+              bubbles: true,
+              // rweb and TweetDeck handle this shortcut through the deprecated legacy fields.
+              // oxlint-disable-next-line typescript/no-deprecated
+              keyCode: 78,
+              // oxlint-disable-next-line typescript/no-deprecated
+              which: 78
+          });
 
     document.dispatchEvent(keyboardEvent);
 
     try {
-        await enterTweetText(text, timeoutMs);
+        const enterText = isXweb ? enterXwebTweetText : enterTweetText;
+        await enterText(text, timeoutMs);
     } catch {
         openTweetComposerInNewTab(text);
     }
@@ -136,6 +164,7 @@ export {
     getColorScheme,
     onColorSchemeChange,
     enterTweetText,
+    enterXwebTweetText,
     openTweetComposerInNewTab,
     composeNewTweet
 };
