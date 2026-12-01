@@ -1,4 +1,4 @@
-[**twi-ext v1.3.0**](../README.md)
+[**twi-ext v1.3.1**](../README.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **getColorScheme**(): [`ColorScheme`](../type-aliases/ColorScheme.md)
 
-Defined in: [ts/util.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/util.ts#L10)
+Defined in: [ts/util.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/util.ts#L10)
 
 Get the current color scheme of the page.
 

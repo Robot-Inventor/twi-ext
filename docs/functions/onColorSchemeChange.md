@@ -1,4 +1,4 @@
-[**twi-ext v1.3.0**](../README.md)
+[**twi-ext v1.3.1**](../README.md)
 
 ***
 
@@ -8,7 +8,7 @@
 
 > **onColorSchemeChange**(`callback`): `void`
 
-Defined in: [ts/util.ts:31](https://github.com/Robot-Inventor/twi-ext/blob/a682c13bb6196300a0957ddb155b2d1927be8b52/src/ts/util.ts#L31)
+Defined in: [ts/util.ts:31](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/util.ts#L31)
 
 Observe changes in the color scheme of the page and call the specified callback function when it changes.
 

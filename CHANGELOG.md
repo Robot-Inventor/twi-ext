@@ -1,5 +1,11 @@
 # twi-ext
 
+## 1.3.1
+
+### Patch Changes
+
+- [#626](https://github.com/Robot-Inventor/twi-ext/pull/626) [`812dda7`](https://github.com/Robot-Inventor/twi-ext/commit/812dda709e71a038d8e4f5bc0d7a5084c82d4282) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: support quoting posts on xweb
+
 ## 1.3.0
 
 ### Minor Changes
