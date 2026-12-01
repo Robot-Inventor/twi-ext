@@ -1,6 +1,6 @@
 import { type BasicTweetProps, isMenubarGrandparentReactProps, isMenubarReactProps } from "../types/reactProps.js";
 import { asyncQuerySelector, asyncQuerySelectorAll } from "async-query";
-import { enterTweetText, openTweetComposerInNewTab } from "./util.js";
+import { enterTweetText, enterXwebTweetText, openTweetComposerInNewTab } from "./util.js";
 import { getInitialState, getReactProps } from "./internal/utility.js";
 import type { TweetData } from "../types/data.js";
 import { getWebClient } from "./internal/webClient.js";
@@ -174,25 +174,6 @@ class Tweet {
     }
 
     /**
-     * Enter the specified text to the post composer on the new UI.
-     * **This method should be called after {@link clickXwebQuoteButton}.**
-     * @param text Text to post.
-     * @param timeoutMs Timeout in milliseconds. After the specified time has elapsed, it throws an error.
-     */
-    private static async enterXwebTweetText(text: string, timeoutMs: number): Promise<void> {
-        const textBox = await asyncQuerySelector<HTMLTextAreaElement>(
-            '[data-slot="xds-modal-body"] textarea',
-            document,
-            timeoutMs
-        );
-
-        if (!textBox) throw new Error("[twi-ext] Failed to get text box of post");
-
-        textBox.value = text;
-        textBox.dispatchEvent(new Event("input", { bubbles: true }));
-    }
-
-    /**
      * Quote the specified post on the new UI.
      * @param text Text to post.
      * @param timeoutMs Timeout in milliseconds. After the specified time has elapsed, it moves to fallback mode.
@@ -221,7 +202,7 @@ class Tweet {
         try {
             await this.clickXwebRepostButton(timeoutMs);
             await Tweet.clickXwebQuoteButton(timeoutMs);
-            await Tweet.enterXwebTweetText(text, timeoutMs);
+            await enterXwebTweetText(text, timeoutMs);
         } catch {
             openComposeScreenInNewTab();
         }
