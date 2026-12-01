@@ -1,4 +1,4 @@
-[**twi-ext v1.3.1**](../README.md)
+[**twi-ext v1.3.2**](../README.md)
 
 ***
 
@@ -8,4 +8,4 @@
 
 > **ProfileInterstitialType** = `""` \| `"sensitive_media"` \| `"fake_account"` \| `"offensive_profile_content"` \| `"timeout"`
 
-Defined in: [types/reactProps.ts:3](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/types/reactProps.ts#L3)
+Defined in: [types/reactProps.ts:3](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/types/reactProps.ts#L3)

@@ -1,4 +1,4 @@
-[**twi-ext v1.3.1**](../README.md)
+[**twi-ext v1.3.2**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: TimelineOptions
 
-Defined in: [ts/timeline.ts:8](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/timeline.ts#L8)
+Defined in: [ts/timeline.ts:8](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/timeline.ts#L8)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [ts/timeline.ts:8](https://github.com/Robot-Inventor/twi-ext/blob/02
 
 > **timeoutMs**: `number`
 
-Defined in: [ts/timeline.ts:13](https://github.com/Robot-Inventor/twi-ext/blob/025ef264dad81df7a80786c2d098244bff563152/src/ts/timeline.ts#L13)
+Defined in: [ts/timeline.ts:13](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/timeline.ts#L13)
 
 The maximum time to wait for the timeline element to be found.
 

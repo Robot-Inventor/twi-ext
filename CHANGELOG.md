@@ -1,5 +1,11 @@
 # twi-ext
 
+## 1.3.2
+
+### Patch Changes
+
+- [#628](https://github.com/Robot-Inventor/twi-ext/pull/628) [`b53c224`](https://github.com/Robot-Inventor/twi-ext/commit/b53c2243578fa60f4abacd6138049fcd306fef60) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - fix: fix an issue where `composeNewTweet()` would not work with the new UI
+
 ## 1.3.1
 
 ### Patch Changes
