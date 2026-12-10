@@ -1,5 +1,5 @@
 import { WEB_ENTRY, getWebClient } from "./internal/webClient.js";
-import { XWEB_CONVERSATION_SELECTOR, observeXwebConversations } from "./internal/xwebConversation.js";
+import { XWEB_DIALOG_SELECTOR, observeXwebDialogs } from "./internal/xwebDialog.js";
 import { readXwebProfile, readXwebTweet } from "./internal/xweb.js";
 import { Profile } from "./profile.js";
 import { Tweet } from "./tweet.js";
@@ -109,8 +109,8 @@ class Timeline {
         };
 
         new MutationObserver(scan).observe(main, this.OBSERVER_OPTIONS);
-        observeXwebConversations(this.OBSERVER_OPTIONS, (conversation) => {
-            this.scanXwebTweets(conversation);
+        observeXwebDialogs(this.OBSERVER_OPTIONS, (dialog) => {
+            this.scanXwebTweets(dialog);
         });
 
         window.addEventListener("pageshow", (event) => {
@@ -129,7 +129,7 @@ class Timeline {
         this.onNewTweetCallback = callback;
         if (getWebClient() === "xweb") {
             queueMicrotask(() => {
-                this.scanXwebTweets(document, `:is(main, ${XWEB_CONVERSATION_SELECTOR})`);
+                this.scanXwebTweets(document, `:is(main, ${XWEB_DIALOG_SELECTOR})`);
             });
         }
     }
