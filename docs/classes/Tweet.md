@@ -1,4 +1,4 @@
-[**twi-ext v1.3.2**](../README.md)
+[**twi-ext v1.3.3**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Class: Tweet
 
-Defined in: [ts/tweet.ts:17](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L17)
+Defined in: [ts/tweet.ts:17](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L17)
 
 Represents a tweet.
 
@@ -16,7 +16,7 @@ Represents a tweet.
 
 > **new Tweet**(`tweet`): `Tweet`
 
-Defined in: [ts/tweet.ts:24](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L24)
+Defined in: [ts/tweet.ts:24](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L24)
 
 Represents a tweet.
 
@@ -40,7 +40,7 @@ The tweet element.
 
 > **get** **data**(): [`TweetData`](../type-aliases/TweetData.md)
 
-Defined in: [ts/tweet.ts:62](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L62)
+Defined in: [ts/tweet.ts:62](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L62)
 
 Read the tweet data using the web client that rendered it.
 
@@ -58,7 +58,7 @@ Tweet data tagged with the web client.
 
 > **get** **element**(): `HTMLElement`
 
-Defined in: [ts/tweet.ts:43](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L43)
+Defined in: [ts/tweet.ts:43](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L43)
 
 Get the tweet element.
 
@@ -76,7 +76,7 @@ The tweet element.
 
 > **get** **metadata**(): [`TweetMetadata`](../interfaces/TweetMetadata.md)
 
-Defined in: [ts/tweet.ts:80](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L80)
+Defined in: [ts/tweet.ts:80](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L80)
 
 Get metadata of the tweet.
 
@@ -94,7 +94,7 @@ Metadata of the tweet.
 
 > **get** **props**(): [`BasicTweetProps`](../interfaces/BasicTweetProps.md)
 
-Defined in: [ts/tweet.ts:51](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L51)
+Defined in: [ts/tweet.ts:51](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L51)
 
 Get the React props of the tweet element.
 
@@ -110,7 +110,7 @@ The React props of the tweet element.
 
 > **quoteTweet**(`text`, `timeoutMs?`, `shouldOpenInNewTab?`): `Promise`\<`void`\>
 
-Defined in: [ts/tweet.ts:224](https://github.com/Robot-Inventor/twi-ext/blob/b53c2243578fa60f4abacd6138049fcd306fef60/src/ts/tweet.ts#L224)
+Defined in: [ts/tweet.ts:224](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/ts/tweet.ts#L224)
 
 Quote specified tweet with specified text.
 This function opens the compose screen and inputs text.

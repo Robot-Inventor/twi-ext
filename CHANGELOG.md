@@ -1,5 +1,11 @@
 # twi-ext
 
+## 1.3.3
+
+### Patch Changes
+
+- [#633](https://github.com/Robot-Inventor/twi-ext/pull/633) [`28835e9`](https://github.com/Robot-Inventor/twi-ext/commit/28835e9d8d262624a20777571e3c369cd3825030) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - fix: observe xweb dialogs instead of conversations
+
 ## 1.3.2
 
 ### Patch Changes
