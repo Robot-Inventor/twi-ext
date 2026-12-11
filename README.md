@@ -53,7 +53,7 @@ This project is licensed under the MIT License. See the [LICENSE](./LICENSE) fil
 ## Development
 
 ```bash
-npm install
+bun install
 ```
 
 ### Build
@@ -61,7 +61,7 @@ npm install
 To build the project and generate the documentation:
 
 ```bash
-npm run build
+bun run build
 ```
 
 ### Format
@@ -69,7 +69,7 @@ npm run build
 To format the code:
 
 ```bash
-npm run format
+bun run format
 ```
 
 ### Lint
@@ -77,7 +77,7 @@ npm run format
 To lint the code:
 
 ```bash
-npm run lint
+bun run lint
 ```
 
 ### Pull Requests
@@ -85,5 +85,5 @@ npm run lint
 This repository uses [Changesets](https://github.com/changesets/changesets) to manage versioning and releases. When creating a pull request, please run the Changesets CLI and commit the changeset file.
 
 ```bash
-npx changeset
+bunx changeset
 ```
