@@ -32,8 +32,8 @@
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
     "lint": "oxlint src",
-    "ci:version": "changeset version && npm run build && npm run typedoc && git add .",
-    "ci:publish": "npm run build && changeset publish",
+    "ci:version": "changeset version && bun run build && bun run typedoc && git add .",
+    "ci:publish": "bun run build && changeset publish",
     "prepare": "ts-patch install && typia patch"
   },
   "dependencies": {
