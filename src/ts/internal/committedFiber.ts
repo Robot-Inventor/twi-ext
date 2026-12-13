@@ -1,10 +1,11 @@
-import { createIs } from "typia";
 import { getReactFiber } from "./utility.js";
+import { type } from "arktype";
 
 type DataRecord = Record<string, unknown>;
 
 const ROOT_FIBER_INDEX = -1;
-const isRecord = createIs<DataRecord>();
+
+const isRecord = type("Record<string, unknown>").allows;
 
 const asRecord = (value: unknown): DataRecord | null => (isRecord(value) ? value : null);
 

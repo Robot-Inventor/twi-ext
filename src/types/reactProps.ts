@@ -1,9 +1,10 @@
-import { createIs } from "typia";
+/* oxlint-disable eslint-core-js/camelcase */
+import { type } from "arktype";
 
 type ProfileInterstitialType = "" | "sensitive_media" | "fake_account" | "offensive_profile_content" | "timeout";
 
 interface UserProps {
-    possibly_sensitive?: boolean | null;
+    possibly_sensitive?: boolean | null | undefined;
     screen_name: string;
     profile_interstitial_type: ProfileInterstitialType;
     /*
@@ -13,21 +14,45 @@ interface UserProps {
      * - https://x.com/sum1to/status/2044787946960916881
      * - https://x.com/sum1to/status/2044790355749675034
      */
-    withheld_in_countries?: string[];
-    has_graduated_access?: boolean;
+    withheld_in_countries?: string[] | undefined;
+    has_graduated_access?: boolean | undefined;
 }
 
+const userPropsSchema = type.declare<UserProps>().type({
+    "has_graduated_access?": "boolean | undefined",
+    "possibly_sensitive?": "boolean | null | undefined",
+    profile_interstitial_type: "'' | 'sensitive_media' | 'fake_account' | 'offensive_profile_content' | 'timeout'",
+    screen_name: "string",
+    "withheld_in_countries?": "string[] | undefined"
+});
+
 interface BasicTweetProps {
-    possibly_sensitive?: boolean | null;
-    possibly_sensitive_editable?: boolean | null;
+    possibly_sensitive?: boolean | null | undefined;
+    possibly_sensitive_editable?: boolean | null | undefined;
     permalink: string;
     user: UserProps;
-    mediaVisibilityResults?: {
-        blurred_image_interstitial?: {
-            opacity: number;
-        };
-    };
+    mediaVisibilityResults?:
+        | {
+              blurred_image_interstitial?:
+                  | {
+                        opacity: number;
+                    }
+                  | undefined;
+          }
+        | undefined;
 }
+
+const basicTweetPropsSchema = type.declare<BasicTweetProps>().type({
+    "mediaVisibilityResults?": type({
+        "blurred_image_interstitial?": type({
+            opacity: "number"
+        }).or("undefined")
+    }).or("undefined"),
+    permalink: "string",
+    "possibly_sensitive?": "boolean | null | undefined",
+    "possibly_sensitive_editable?": "boolean | null | undefined",
+    user: userPropsSchema
+});
 
 interface MenubarReactProps {
     children: [
@@ -45,7 +70,22 @@ interface MenubarReactProps {
     ];
 }
 
-const isMenubarReactProps = createIs<MenubarReactProps>();
+const isMenubarReactProps = type.declare<MenubarReactProps>().type({
+    children: [
+        "unknown",
+        {
+            props: {
+                retweetWithCommentLink: {
+                    state: {
+                        quotedStatus: basicTweetPropsSchema
+                    }
+                }
+            }
+        },
+        "...",
+        "unknown[]"
+    ]
+}).allows;
 
 interface MenubarGrandparentReactProps {
     children: [
@@ -58,7 +98,16 @@ interface MenubarGrandparentReactProps {
     ];
 }
 
-const isMenubarGrandparentReactProps = createIs<MenubarGrandparentReactProps>();
+const isMenubarGrandparentReactProps = type.declare<MenubarGrandparentReactProps>().type({
+    children: [
+        {
+            props: {
+                isFocalTweet: "boolean"
+            }
+        },
+        "unknown"
+    ]
+}).allows;
 
 interface ProfileReactPropsData {
     children: [
@@ -78,7 +127,23 @@ interface ProfileReactPropsData {
     ];
 }
 
-const isProfileReactPropsData = createIs<ProfileReactPropsData>();
+const isProfileReactPropsData = type.declare<ProfileReactPropsData>().type({
+    children: [
+        {
+            props: {
+                children: [
+                    "unknown",
+                    {
+                        props: {
+                            user: userPropsSchema
+                        }
+                    }
+                ]
+            }
+        },
+        "unknown"
+    ]
+}).allows;
 
 export {
     type ProfileInterstitialType,
