@@ -47,7 +47,7 @@
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "ts-patch": "^4.0.0",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1",
