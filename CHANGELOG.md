@@ -1,5 +1,11 @@
 # twi-ext
 
+## 1.4.0
+
+### Minor Changes
+
+- [#639](https://github.com/Robot-Inventor/twi-ext/pull/639) [`714aeef`](https://github.com/Robot-Inventor/twi-ext/commit/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: replace typia with arktype
+
 ## 1.3.3
 
 ### Patch Changes

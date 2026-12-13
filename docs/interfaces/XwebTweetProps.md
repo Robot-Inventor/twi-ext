@@ -1,4 +1,4 @@
-[**twi-ext v1.3.3**](../README.md)
+[**twi-ext v1.4.0**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: XwebTweetProps
 
-Defined in: [types/data.ts:12](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L12)
+Defined in: [types/data.ts:23](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L23)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [types/data.ts:12](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > **id**: `string`
 
-Defined in: [types/data.ts:13](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L13)
+Defined in: [types/data.ts:24](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L24)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [types/data.ts:13](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > `optional` **permalink?**: `string`
 
-Defined in: [types/data.ts:14](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L14)
+Defined in: [types/data.ts:25](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L25)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [types/data.ts:14](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > `optional` **possibly\_sensitive?**: `boolean` \| `null`
 
-Defined in: [types/data.ts:15](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L15)
+Defined in: [types/data.ts:26](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L26)
 
 ***
 
@@ -38,4 +38,4 @@ Defined in: [types/data.ts:15](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > `optional` **user?**: [`XwebUserProps`](XwebUserProps.md)
 
-Defined in: [types/data.ts:16](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L16)
+Defined in: [types/data.ts:27](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L27)
