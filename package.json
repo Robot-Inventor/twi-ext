@@ -27,7 +27,7 @@
     "provenance": true
   },
   "scripts": {
-    "build": "rimraf dist && tsc",
+    "build": "tsc",
     "typedoc": "typedoc --plugin typedoc-plugin-markdown --cleanOutputDir --excludePrivate --includeVersion --readme none src/ts/index.ts",
     "format": "oxfmt --write .",
     "format:check": "oxfmt --check .",
@@ -47,7 +47,6 @@
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.97.0",
-    "rimraf": "^6.1.4",
     "ts-patch": "^4.0.0",
     "typedoc": "^0.28.20",
     "typedoc-plugin-markdown": "^4.14.1",
