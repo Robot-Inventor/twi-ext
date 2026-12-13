@@ -1,6 +1,5 @@
+import { type InitialState, parseInitialStateJson } from "../../types/initialState.js";
 import { type UserProps, isProfileReactPropsData } from "../../types/reactProps.js";
-import type { InitialState } from "../../types/initialState.js";
-import { json } from "typia";
 
 interface ReactFiber {
     pendingProps?: unknown;
@@ -67,10 +66,7 @@ const getInitialState = (): InitialState => {
 
     if (!initialStateText) throw new Error("[twi-ext] Failed to extract initial state.");
 
-    const initialState = json.isParse<InitialState>(initialStateText);
-    if (!initialState) throw new Error("[twi-ext] Failed to parse initial state.");
-
-    return initialState;
+    return parseInitialStateJson(initialStateText);
 };
 
 export { getReactFiber, getReactProps, getInitialState, getUserPropsFromFiberTree };

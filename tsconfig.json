@@ -1,10 +1,3 @@
 {
-    "extends": "@robot-inventor/tsconfig-base/tsc.json",
-    "compilerOptions": {
-        "plugins": [
-            {
-                "transform": "typia/lib/transform"
-            }
-        ]
-    }
+    "extends": "@robot-inventor/tsconfig-base/bundler.json"
 }

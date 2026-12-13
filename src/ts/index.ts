@@ -1,4 +1,4 @@
-import type { BasicTweetProps, ProfileInterstitialType, UserProps } from "../types/reactProps.d.ts";
+import type { BasicTweetProps, ProfileInterstitialType, UserProps } from "../types/reactProps.js";
 import { type ColorScheme, composeNewTweet, getColorScheme, onColorSchemeChange } from "./util.js";
 import type {
     ProfileData,

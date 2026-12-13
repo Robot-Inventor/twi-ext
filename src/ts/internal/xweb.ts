@@ -1,12 +1,14 @@
 /* oxlint-disable eslint-core-js/camelcase */
 import { type DataRecord, asRecord, getAncestorProps } from "./committedFiber.js";
-import type { XwebProfileData, XwebTweetData, XwebTweetProps, XwebUserProps } from "../../types/data.js";
-import { createIs } from "typia";
+import {
+    type XwebProfileData,
+    type XwebTweetData,
+    type XwebUserProps,
+    isXwebTweetProps,
+    isXwebUserProps
+} from "../../types/data.js";
 
 type ReadRecord = (id: string) => DataRecord | null;
-
-const isXwebUserProps = createIs<XwebUserProps>();
-const isXwebTweetProps = createIs<XwebTweetProps>();
 
 const callMethod = (record: DataRecord | null, key: string): DataRecord | null => {
     const method = record?.[key];
