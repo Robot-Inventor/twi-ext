@@ -1,4 +1,4 @@
-[**twi-ext v1.3.3**](../README.md)
+[**twi-ext v1.4.0**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: XwebTweetData
 
-Defined in: [types/data.ts:19](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L19)
+Defined in: [types/data.ts:37](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L37)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [types/data.ts:19](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > **client**: `"xweb"`
 
-Defined in: [types/data.ts:20](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L20)
+Defined in: [types/data.ts:38](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L38)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [types/data.ts:20](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > **metadata**: `object`
 
-Defined in: [types/data.ts:22](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L22)
+Defined in: [types/data.ts:40](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L40)
 
 #### isFocalMode?
 
@@ -38,4 +38,4 @@ Defined in: [types/data.ts:22](https://github.com/Robot-Inventor/twi-ext/blob/c5
 
 > **props**: [`XwebTweetProps`](XwebTweetProps.md)
 
-Defined in: [types/data.ts:21](https://github.com/Robot-Inventor/twi-ext/blob/c5d09b5e5fc081d573f15c89f0ad9a746eb19540/src/types/data.ts#L21)
+Defined in: [types/data.ts:39](https://github.com/Robot-Inventor/twi-ext/blob/714aeef0b09d8c5f2260536a9c2c31f80e1b35cb/src/types/data.ts#L39)
