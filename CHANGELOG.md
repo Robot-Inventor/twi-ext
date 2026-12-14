@@ -1,5 +1,11 @@
 # twi-ext
 
+## 1.4.1
+
+### Patch Changes
+
+- [#641](https://github.com/Robot-Inventor/twi-ext/pull/641) [`3181bbb`](https://github.com/Robot-Inventor/twi-ext/commit/3181bbbede9dc18ee7c9867be30ee33bb3f18e17) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - perf(xweb): drop readXwebTweet check in Timeline
+
 ## 1.4.0
 
 ### Minor Changes
