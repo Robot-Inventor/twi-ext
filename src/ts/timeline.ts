@@ -1,9 +1,9 @@
 import { WEB_ENTRY, getWebClient } from "./internal/webClient.js";
 import { XWEB_DIALOG_SELECTOR, observeXwebDialogs } from "./internal/xwebDialog.js";
-import { readXwebProfile, readXwebTweet } from "./internal/xweb.js";
 import { Profile } from "./profile.js";
 import { Tweet } from "./tweet.js";
 import { asyncQuerySelector } from "async-query";
+import { readXwebProfile } from "./internal/xweb.js";
 
 interface TimelineOptions {
     /**
@@ -153,7 +153,7 @@ class Timeline {
 
         const tweets = root.querySelectorAll<HTMLElement>(`${scope} ${Timeline.XWEB_TWEET_SELECTOR}`);
         for (const tweet of tweets) {
-            if (!this.seenTweets.has(tweet) && readXwebTweet(tweet)) {
+            if (!this.seenTweets.has(tweet)) {
                 this.seenTweets.add(tweet);
                 callback(new Tweet(tweet));
             }
