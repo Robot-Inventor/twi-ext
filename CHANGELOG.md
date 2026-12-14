@@ -1,5 +1,15 @@
 # twi-ext
 
+## 1.4.2
+
+### Patch Changes
+
+- [#645](https://github.com/Robot-Inventor/twi-ext/pull/645) [`1d04338`](https://github.com/Robot-Inventor/twi-ext/commit/1d04338f7e51bb1b696aca8525eda7c18837d5c8) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - perf: drop per-dialog mutation observers
+
+- [#643](https://github.com/Robot-Inventor/twi-ext/pull/643) [`19246c8`](https://github.com/Robot-Inventor/twi-ext/commit/19246c8cef62d1989c720083cfcc51ac72f35861) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - refactor: share tweet scanning
+
+- [#646](https://github.com/Robot-Inventor/twi-ext/pull/646) [`c6cf0c7`](https://github.com/Robot-Inventor/twi-ext/commit/c6cf0c7eb9d6969b8c12cb502bb35f6214c6c246) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - refactor: share quote tweet flow
+
 ## 1.4.1
 
 ### Patch Changes

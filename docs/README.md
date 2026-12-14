@@ -1,8 +1,8 @@
-**twi-ext v1.4.1**
+**twi-ext v1.4.2**
 
 ***
 
-# twi-ext v1.4.1
+# twi-ext v1.4.2
 
 ## Classes
 
