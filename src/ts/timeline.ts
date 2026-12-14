@@ -99,7 +99,7 @@ class Timeline {
         };
 
         new MutationObserver(scan).observe(main, this.OBSERVER_OPTIONS);
-        observeXwebDialogs(this.OBSERVER_OPTIONS, (dialog) => {
+        observeXwebDialogs((dialog) => {
             this.scanTweets(dialog, Timeline.XWEB_TWEET_SELECTOR);
         });
 
