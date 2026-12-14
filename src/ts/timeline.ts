@@ -59,17 +59,7 @@ class Timeline {
 
     private observeRweb(main: HTMLElement, timeoutMs: number): void {
         const scan = (): void => {
-            const callback = this.onNewTweetCallback;
-            if (callback) {
-                const tweets = document.querySelectorAll<HTMLElement>('[data-testid="tweet"]');
-
-                for (const tweet of tweets) {
-                    if (!this.seenTweets.has(tweet)) {
-                        this.seenTweets.add(tweet);
-                        callback(new Tweet(tweet));
-                    }
-                }
-            }
+            this.scanTweets(document, '[data-testid="tweet"]');
 
             if (this.onNewProfileCallback) {
                 const profiles = document.querySelectorAll<HTMLElement>(Timeline.PROFILE_SELECTOR);
@@ -104,17 +94,17 @@ class Timeline {
 
     private observeXweb(main: HTMLElement): void {
         const scan = (): void => {
-            this.scanXwebTweets(main);
+            this.scanTweets(main, Timeline.XWEB_TWEET_SELECTOR);
             this.scanXwebProfile();
         };
 
         new MutationObserver(scan).observe(main, this.OBSERVER_OPTIONS);
         observeXwebDialogs(this.OBSERVER_OPTIONS, (dialog) => {
-            this.scanXwebTweets(dialog);
+            this.scanTweets(dialog, Timeline.XWEB_TWEET_SELECTOR);
         });
 
         window.addEventListener("pageshow", (event) => {
-            this.scanXwebTweets(main);
+            this.scanTweets(main, Timeline.XWEB_TWEET_SELECTOR);
             this.scanXwebProfile(event.persisted);
         });
 
@@ -129,7 +119,7 @@ class Timeline {
         this.onNewTweetCallback = callback;
         if (getWebClient() === "xweb") {
             queueMicrotask(() => {
-                this.scanXwebTweets(document, `:is(main, ${XWEB_DIALOG_SELECTOR})`);
+                this.scanTweets(document, `:is(main, ${XWEB_DIALOG_SELECTOR}) ${Timeline.XWEB_TWEET_SELECTOR}`);
             });
         }
     }
@@ -147,12 +137,11 @@ class Timeline {
         }
     }
 
-    private scanXwebTweets(root: ParentNode, scope = ""): void {
+    private scanTweets(root: ParentNode, selector: string): void {
         const callback = this.onNewTweetCallback;
         if (!callback) return;
 
-        const tweets = root.querySelectorAll<HTMLElement>(`${scope} ${Timeline.XWEB_TWEET_SELECTOR}`);
-        for (const tweet of tweets) {
+        for (const tweet of root.querySelectorAll<HTMLElement>(selector)) {
             if (!this.seenTweets.has(tweet)) {
                 this.seenTweets.add(tweet);
                 callback(new Tweet(tweet));
