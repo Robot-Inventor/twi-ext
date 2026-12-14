@@ -174,41 +174,6 @@ class Tweet {
     }
 
     /**
-     * Quote the specified post on the new UI.
-     * @param text Text to post.
-     * @param timeoutMs Timeout in milliseconds. After the specified time has elapsed, it moves to fallback mode.
-     * @param shouldOpenInNewTab Whether to open the compose screen in a new tab immediately.
-     */
-    private async quoteXwebTweet(text: string, timeoutMs: number, shouldOpenInNewTab: boolean): Promise<void> {
-        const openComposeScreenInNewTab = (): void => {
-            const data = readXwebTweet(this.tweetElement);
-            if (!data) throw new Error("[twi-ext] Failed to get the quoted post ID");
-
-            const search = {
-                // oxlint-disable-next-line eslint-core-js/camelcase
-                quote_tweet_id: data.props.id,
-                text
-            } as const;
-
-            open(`https://x.com/compose/post?${new URLSearchParams(search)}`, "_blank", "noopener");
-        };
-
-        if (shouldOpenInNewTab) {
-            openComposeScreenInNewTab();
-
-            return;
-        }
-
-        try {
-            await this.clickXwebRepostButton(timeoutMs);
-            await Tweet.clickXwebQuoteButton(timeoutMs);
-            await enterXwebTweetText(text, timeoutMs);
-        } catch {
-            openComposeScreenInNewTab();
-        }
-    }
-
-    /**
      * Quote specified tweet with specified text.
      * This function opens the compose screen and inputs text.
      * It does not click the submit button.
@@ -222,26 +187,45 @@ class Tweet {
      */
     // oxlint-disable-next-line no-magic-numbers
     public async quoteTweet(text: string, timeoutMs = 1000, shouldOpenInNewTab = false): Promise<void> {
-        if (getWebClient() === "xweb") {
-            return this.quoteXwebTweet(text, timeoutMs, shouldOpenInNewTab);
-        }
+        const isXweb = getWebClient() === "xweb";
 
-        const sourceTweetPermalink = this.props.permalink;
-        const tweetTextWithSourceLink = `${text}\nhttps://x.com${sourceTweetPermalink}`;
+        const openComposerInNewTab = (): void => {
+            if (!isXweb) {
+                openTweetComposerInNewTab(`${text}\nhttps://x.com${this.props.permalink}`);
+
+                return;
+            }
+
+            const data = readXwebTweet(this.tweetElement);
+            if (!data) throw new Error("[twi-ext] Failed to get the quoted post ID");
+
+            const search = {
+                // oxlint-disable-next-line eslint-core-js/camelcase
+                quote_tweet_id: data.props.id,
+                text
+            } as const;
+
+            open(`https://x.com/compose/post?${new URLSearchParams(search)}`, "_blank", "noopener");
+        };
 
         if (shouldOpenInNewTab) {
-            openTweetComposerInNewTab(tweetTextWithSourceLink);
+            openComposerInNewTab();
 
             return;
         }
 
         try {
-            await this.clickRetweetButton(timeoutMs);
-            await Tweet.clickQuoteButton(timeoutMs);
-
-            await enterTweetText(text, timeoutMs);
+            if (isXweb) {
+                await this.clickXwebRepostButton(timeoutMs);
+                await Tweet.clickXwebQuoteButton(timeoutMs);
+                await enterXwebTweetText(text, timeoutMs);
+            } else {
+                await this.clickRetweetButton(timeoutMs);
+                await Tweet.clickQuoteButton(timeoutMs);
+                await enterTweetText(text, timeoutMs);
+            }
         } catch {
-            openTweetComposerInNewTab(tweetTextWithSourceLink);
+            openComposerInNewTab();
         }
     }
 }
