@@ -45,7 +45,7 @@
     "@robot-inventor/oxlint-config": "^2.2.1",
     "@robot-inventor/tsconfig-base": "^7.2.0",
     "arktype": "^3.0.6",
-    "oxfmt": "^0.82.0",
+    "oxfmt": "^0.83.0",
     "oxlint": "^1.97.0",
     "tsdown": "^0.23.10",
     "typedoc": "^0.28.20",
