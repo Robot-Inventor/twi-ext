@@ -1,4 +1,4 @@
-[**twi-ext v1.4.2**](../README.md)
+[**twi-ext v1.4.3**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Class: Profile
 
-Defined in: [ts/profile.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/c6cf0c7eb9d6969b8c12cb502bb35f6214c6c246/src/ts/profile.ts#L10)
+Defined in: [ts/profile.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/profile.ts#L10)
 
 Represents a profile.
 
@@ -16,7 +16,7 @@ Represents a profile.
 
 > **new Profile**(`profile`): `Profile`
 
-Defined in: [ts/profile.ts:17](https://github.com/Robot-Inventor/twi-ext/blob/c6cf0c7eb9d6969b8c12cb502bb35f6214c6c246/src/ts/profile.ts#L17)
+Defined in: [ts/profile.ts:17](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/profile.ts#L17)
 
 Represents a profile.
 
@@ -40,7 +40,7 @@ The profile element.
 
 > **get** **data**(): [`ProfileData`](../type-aliases/ProfileData.md)
 
-Defined in: [ts/profile.ts:39](https://github.com/Robot-Inventor/twi-ext/blob/c6cf0c7eb9d6969b8c12cb502bb35f6214c6c246/src/ts/profile.ts#L39)
+Defined in: [ts/profile.ts:39](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/profile.ts#L39)
 
 Read the profile data using the web client that rendered it.
 
@@ -58,7 +58,7 @@ Profile data tagged with the web client.
 
 > **get** **props**(): [`UserProps`](../interfaces/UserProps.md)
 
-Defined in: [ts/profile.ts:25](https://github.com/Robot-Inventor/twi-ext/blob/c6cf0c7eb9d6969b8c12cb502bb35f6214c6c246/src/ts/profile.ts#L25)
+Defined in: [ts/profile.ts:25](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/profile.ts#L25)
 
 Get the React props of the profile element.
 
