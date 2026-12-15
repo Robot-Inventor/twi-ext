@@ -1,5 +1,13 @@
 # twi-ext
 
+## 1.4.3
+
+### Patch Changes
+
+- [#649](https://github.com/Robot-Inventor/twi-ext/pull/649) [`0d55bd3`](https://github.com/Robot-Inventor/twi-ext/commit/0d55bd354d9694e5eeafa0964840c9d1bfd4a667) Thanks [@renovate](https://github.com/apps/renovate)! - chore(deps): update dependency arktype to ^3.0.9
+
+- [#647](https://github.com/Robot-Inventor/twi-ext/pull/647) [`e6e92ed`](https://github.com/Robot-Inventor/twi-ext/commit/e6e92ed003f01fdf466ef9f418d22cc81e3c1833) Thanks [@renovate](https://github.com/apps/renovate)! - chore(deps): update dependency @ark/aot to ^3.0.7
+
 ## 1.4.2
 
 ### Patch Changes

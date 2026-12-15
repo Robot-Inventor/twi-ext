@@ -1,4 +1,4 @@
-[**twi-ext v1.4.2**](../README.md)
+[**twi-ext v1.4.3**](../README.md)
 
 ***
 
@@ -8,4 +8,4 @@
 
 > **ProfileData** = \{ `client`: `"rweb"`; `props`: [`UserProps`](../interfaces/UserProps.md); \} \| [`XwebProfileData`](../interfaces/XwebProfileData.md)
 
-Defined in: [types/data.ts:59](https://github.com/Robot-Inventor/twi-ext/blob/c6cf0c7eb9d6969b8c12cb502bb35f6214c6c246/src/types/data.ts#L59)
+Defined in: [types/data.ts:59](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L59)

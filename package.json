@@ -1,6 +1,6 @@
 {
   "name": "twi-ext",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "description": "Unofficial utility to develop browser extensions for Twitter / X",
   "keywords": [
     "browser-extension",
