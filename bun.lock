@@ -8,7 +8,7 @@
         "async-query": "^3.0.6",
       },
       "devDependencies": {
-        "@ark/aot": "^3.0.6",
+        "@ark/aot": "^3.0.9",
         "@changesets/changelog-github": "^2.0.1",
         "@changesets/cli": "^3.2.0",
         "@robot-inventor/oxlint-config": "^2.2.2",
@@ -23,7 +23,7 @@
     },
   },
   "packages": {
-    "@ark/aot": ["@ark/aot@3.0.6", "", { "dependencies": { "@jridgewell/sourcemap-codec": "1.5.5", "magic-string": "0.30.19", "oxc-parser": "0.153.0", "oxc-resolver": "11.24.2", "unplugin": "3.4.0" }, "peerDependencies": { "arktype": "3.0.6", "eslint": ">=9", "tsrs": "*", "typescript": ">=5.5" }, "optionalPeers": ["eslint", "tsrs", "typescript"] }, "sha512-xFzExNPjGYzLSQBWp1exQ/6elx1Ja4eZ1OSA47F982QA5vpm2Uw0JL9Ll7x84bb+KG8Xp/e4l4Wza+tx9/MVIA=="],
+    "@ark/aot": ["@ark/aot@3.0.9", "", { "dependencies": { "@jridgewell/sourcemap-codec": "1.5.5", "magic-string": "0.30.19", "oxc-parser": "0.153.0", "oxc-resolver": "11.24.2", "unplugin": "3.4.0" }, "peerDependencies": { "arktype": "3.0.9", "eslint": ">=9", "tsrs": "*", "typescript": ">=5.5" }, "optionalPeers": ["eslint", "tsrs", "typescript"] }, "sha512-NpzWygCz+P2KIogMgB6wi6vrAslKLMSw2RnZzqCxDcpWzpOankxmjMacznf3SWWdNDrYlgnDdBkd6k/2TGQdBw=="],
 
     "@cacheable/memory": ["@cacheable/memory@2.2.0", "", { "dependencies": { "@cacheable/utils": "^2.5.0", "@keyv/bigmap": "^1.3.1", "hookified": "^1.15.1", "keyv": "^5.6.0" } }, "sha512-CTLKqLItRCEixEAewD3/j9DB3/o96gpTPD4eJ1v+DGOlxZRZncRQkGYqqnAGCscYd6RNeXfGeiuCphsPtqyIfQ=="],
 
