@@ -13,7 +13,7 @@
         "@changesets/cli": "^3.2.0",
         "@robot-inventor/oxlint-config": "^2.2.2",
         "@robot-inventor/tsconfig-base": "^7.2.0",
-        "arktype": "^3.0.6",
+        "arktype": "^3.0.9",
         "oxfmt": "^0.83.0",
         "oxlint": "^1.98.0",
         "tsdown": "^0.23.10",
@@ -455,7 +455,7 @@
 
     "argparse": ["argparse@2.0.1", "", {}, "sha512-8+9WqebbFzpX9OR+Wa6O29asIogeRMzcGtAINdpMHHyAg10f05aSFVBbcEqGf/PXw1EjAZ+q2/bEBg3DvurK3Q=="],
 
-    "arktype": ["arktype@3.0.6", "", { "bin": { "ark": "out/cli.js" } }, "sha512-LQRqvx5U2fatyrH9EPCqtv38UFfWAn83jWb7zBjg7ijVJuOuYMdp/qf3yZjaltHI7mnqf84p1pYOM089yKQr2Q=="],
+    "arktype": ["arktype@3.0.9", "", { "bin": { "ark": "out/cli.js" } }, "sha512-NKDNyPIgwXJuydAhUoio+wWWcjJ5d1wEQsQgcvq+bXVDNuOlbodz3u0JUTIq3+LTJA5or0DmSHsgrYcMO+GB0Q=="],
 
     "array-buffer-byte-length": ["array-buffer-byte-length@1.0.2", "", { "dependencies": { "call-bound": "^1.0.3", "is-array-buffer": "^3.0.5" } }, "sha512-LHE+8BuR7RYGDKvnrmcuSq3tDcKv9OFEXQt/HpbZhY7V6h0zlUXutnAD82GiFx9rdieCMjkvtcsPqBwgUl1Iiw=="],
 
