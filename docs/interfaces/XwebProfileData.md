@@ -1,4 +1,4 @@
-[**twi-ext v1.4.3**](../README.md)
+[**twi-ext v2.0.0**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: XwebProfileData
 
-Defined in: [types/data.ts:46](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L46)
+Defined in: [types/data.ts:46](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L46)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [types/data.ts:46](https://github.com/Robot-Inventor/twi-ext/blob/e6
 
 > **client**: `"xweb"`
 
-Defined in: [types/data.ts:47](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L47)
+Defined in: [types/data.ts:47](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L47)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [types/data.ts:47](https://github.com/Robot-Inventor/twi-ext/blob/e6
 
 > `optional` **isLoggedInUser?**: `boolean`
 
-Defined in: [types/data.ts:49](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L49)
+Defined in: [types/data.ts:49](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L49)
 
 ***
 
@@ -30,4 +30,4 @@ Defined in: [types/data.ts:49](https://github.com/Robot-Inventor/twi-ext/blob/e6
 
 > **props**: [`XwebUserProps`](XwebUserProps.md)
 
-Defined in: [types/data.ts:48](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L48)
+Defined in: [types/data.ts:48](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L48)

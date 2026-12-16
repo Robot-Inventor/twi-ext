@@ -1,4 +1,4 @@
-[**twi-ext v1.4.3**](../README.md)
+[**twi-ext v2.0.0**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: TweetMetadata
 
-Defined in: [ts/tweet.ts:9](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/tweet.ts#L9)
+Defined in: [ts/tweet.ts:9](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/ts/tweet.ts#L9)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [ts/tweet.ts:9](https://github.com/Robot-Inventor/twi-ext/blob/e6e92
 
 > **isFocalMode**: `boolean`
 
-Defined in: [ts/tweet.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/tweet.ts#L10)
+Defined in: [ts/tweet.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/ts/tweet.ts#L10)
 
 ***
 
@@ -22,4 +22,4 @@ Defined in: [ts/tweet.ts:10](https://github.com/Robot-Inventor/twi-ext/blob/e6e9
 
 > **isPostedByCurrentUser**: `boolean`
 
-Defined in: [ts/tweet.ts:11](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/tweet.ts#L11)
+Defined in: [ts/tweet.ts:11](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/ts/tweet.ts#L11)

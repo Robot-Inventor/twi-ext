@@ -1,4 +1,4 @@
-[**twi-ext v1.4.3**](../README.md)
+[**twi-ext v2.0.0**](../README.md)
 
 ***
 
@@ -6,6 +6,6 @@
 
 # Type Alias: ColorScheme
 
-> **ColorScheme** = `"light"` \| `"darkblue"` \| `"black"` \| `"unknown"`
+> **ColorScheme** = `KnownColorScheme` \| `"unknown"`
 
-Defined in: [ts/util.ts:5](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/ts/util.ts#L5)
+Defined in: [ts/util.ts:7](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/ts/util.ts#L7)
