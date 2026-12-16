@@ -1,5 +1,19 @@
 # twi-ext
 
+## 2.0.0
+
+### Major Changes
+
+- [#654](https://github.com/Robot-Inventor/twi-ext/pull/654) [`cd1d308`](https://github.com/Robot-Inventor/twi-ext/commit/cd1d3088d5dc5fe8ff82cc0be6d131f63ab9a843) Thanks [@Robot-Inventor](https://github.com/Robot-Inventor)! - feat: make `getColorScheme()` compatible with xweb
+
+    Changed the return value of `getColorScheme()` in dark mode from `"black"` to `"dark"`, and removed `"darkblue"`, which no longer exists, from the return type.
+
+### Patch Changes
+
+- [#657](https://github.com/Robot-Inventor/twi-ext/pull/657) [`a925bea`](https://github.com/Robot-Inventor/twi-ext/commit/a925bea248521b15c4e82033d46af34878ff5339) Thanks [@renovate](https://github.com/apps/renovate)! - chore(deps): update dependency arktype to ^3.0.10
+
+- [#656](https://github.com/Robot-Inventor/twi-ext/pull/656) [`adf330a`](https://github.com/Robot-Inventor/twi-ext/commit/adf330ac5414c8ebdce7af8f14d7921227305791) Thanks [@renovate](https://github.com/apps/renovate)! - chore(deps): update dependency @ark/aot to ^3.0.10
+
 ## 1.4.3
 
 ### Patch Changes

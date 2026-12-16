@@ -1,4 +1,4 @@
-[**twi-ext v1.4.3**](../README.md)
+[**twi-ext v2.0.0**](../README.md)
 
 ***
 
@@ -6,7 +6,7 @@
 
 # Interface: XwebUserProps
 
-Defined in: [types/data.ts:4](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L4)
+Defined in: [types/data.ts:4](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L4)
 
 ## Properties
 
@@ -14,7 +14,7 @@ Defined in: [types/data.ts:4](https://github.com/Robot-Inventor/twi-ext/blob/e6e
 
 > `optional` **has\_graduated\_access?**: `boolean`
 
-Defined in: [types/data.ts:5](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L5)
+Defined in: [types/data.ts:5](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L5)
 
 ***
 
@@ -22,7 +22,7 @@ Defined in: [types/data.ts:5](https://github.com/Robot-Inventor/twi-ext/blob/e6e
 
 > `optional` **possibly\_sensitive?**: `boolean` \| `null`
 
-Defined in: [types/data.ts:6](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L6)
+Defined in: [types/data.ts:6](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L6)
 
 ***
 
@@ -30,7 +30,7 @@ Defined in: [types/data.ts:6](https://github.com/Robot-Inventor/twi-ext/blob/e6e
 
 > `optional` **profile\_interstitial\_type?**: `string` \| `null`
 
-Defined in: [types/data.ts:7](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L7)
+Defined in: [types/data.ts:7](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L7)
 
 ***
 
@@ -38,7 +38,7 @@ Defined in: [types/data.ts:7](https://github.com/Robot-Inventor/twi-ext/blob/e6e
 
 > **screen\_name**: `string`
 
-Defined in: [types/data.ts:8](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L8)
+Defined in: [types/data.ts:8](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L8)
 
 ***
 
@@ -46,4 +46,4 @@ Defined in: [types/data.ts:8](https://github.com/Robot-Inventor/twi-ext/blob/e6e
 
 > `optional` **withheld\_in\_countries?**: `string`[] \| `null`
 
-Defined in: [types/data.ts:9](https://github.com/Robot-Inventor/twi-ext/blob/e6e92ed003f01fdf466ef9f418d22cc81e3c1833/src/types/data.ts#L9)
+Defined in: [types/data.ts:9](https://github.com/Robot-Inventor/twi-ext/blob/a925bea248521b15c4e82033d46af34878ff5339/src/types/data.ts#L9)
