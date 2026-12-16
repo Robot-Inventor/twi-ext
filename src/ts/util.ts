@@ -2,23 +2,30 @@ import { asyncQuerySelector, asyncQuerySelectorAll } from "async-query";
 import { TWEETDECK_DOMAINS } from "./constants.js";
 import { getWebClient } from "./internal/webClient.js";
 
-type ColorScheme = "light" | "darkblue" | "black" | "unknown";
+const colorSchemes = ["light", "dark"] as const;
+type KnownColorScheme = (typeof colorSchemes)[number];
+type ColorScheme = KnownColorScheme | "unknown";
+
+const isKnownColorScheme = (value: string | undefined): value is KnownColorScheme =>
+    colorSchemes.some((scheme) => scheme === value);
 
 /**
  * Get the current color scheme of the page.
- * @returns The color scheme of the page. The possible values are "light", "darkblue", "black", and "unknown".
+ * @returns The color scheme of the page. The possible values are "light", "dark", and "unknown".
  */
 const getColorScheme = (): ColorScheme => {
+    const dataTheme = document.documentElement.dataset["theme"];
+    if (isKnownColorScheme(dataTheme)) {
+        return dataTheme;
+    }
+
     const background = document.body.style.backgroundColor;
     switch (background) {
         case "rgb(255, 255, 255)":
             return "light";
 
-        case "rgb(21, 32, 43)":
-            return "darkblue";
-
         case "rgb(0, 0, 0)":
-            return "black";
+            return "dark";
 
         default:
             return "unknown";
@@ -40,6 +47,7 @@ const onColorSchemeChange = (callback: (colorScheme: ColorScheme) => void): void
         callback(colorScheme);
     });
 
+    observer.observe(document.documentElement, { attributeFilter: ["data-theme"], attributes: true });
     observer.observe(document.body, { attributeFilter: ["style"], attributes: true });
 };
 
